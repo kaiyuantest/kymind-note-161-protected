@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "owner": "kaiyuantest",
+  "repository": "kymind-note-161-protected",
+  "branch": "main",
+  "resources": [
+    {
+      "kind": "mindmap",
+      "access": "paid",
+      "id": "note-161-kymind-note-161-protected",
+      "entry": "courses/note-161-kymind-note-161-protected/course.json",
+      "title": "笔记 161 · 加密版",
+      "sourceUrl": "https://raw.githubusercontent.com/kaiyuantest/kymind-note-161-protected/main/courses/note-161-kymind-note-161-protected/course.json",
+      "releaseId": "r1",
+      "manifestHash": "272d94abb8c5d4227c6780cbc566612c44b0bc7674691dd87185c10ebbf34ea2",
+      "authorPublicKeyHex": "153507209378d6fbe60932f00e5b08d18c4a21c6440d62bd6f3dc9c3b4e91c94",
+      "entrySha256": "79f006c077a3824df30383093ff2318c84c6d8f2d8f4e5a870d02ab96eda9063",
+      "signatureHex": "051ee7d5b14d7fb7eb1a90aae68193b9a11d51dd258ae9ad259687b71ff68aed1ac1c9ae7d2c253acd058a6e2040cad7975154156515b0f385013ab39512da02"
+    }
+  ]
+}
